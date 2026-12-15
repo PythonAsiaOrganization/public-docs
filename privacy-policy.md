@@ -127,5 +127,5 @@ We may update this Privacy Policy to reflect changes in legal requirements, oper
 
 For questions, concerns, or to exercise your rights, please contact us:
 
-**Email:** [privacy@pythonasia.org](mailto:privacy@pythonasia.org)  
-**Mailing Address:** 110-0015 Tokyo-to, Taito-ku, Higashi-Ueno 1-11-1, GOSHO Kasugadori Building, 9th Floor.
+- **Email:** [privacy@pythonasia.org](mailto:privacy@pythonasia.org)
+- **Mailing Address:** 110-0015 Tokyo-to, Taito-ku, Higashi-Ueno 1-11-1, GOSHO Kasugadori Building, 9th Floor.

@@ -2,8 +2,6 @@
 
 (2025-01-30 Freilla Mae Espinola)
 
-# Health & Safety Guidelines
-
 Python Asia Organization (**PAO**) is committed to ensuring a **safe, inclusive, and welcoming environment** for all participants attending our events, whether online or in person. Our community brings together **Python developers, enthusiasts, organizers, and learners** from diverse locations, cultures, and backgrounds to collaborate, share knowledge, and grow together.
 
 While this diversity strengthens our collective knowledge and collaboration, it also requires us to be **mindful of health considerations and event safety** to ensure that all participants feel comfortable and respected.
@@ -17,7 +15,7 @@ By following these guidelines, we can work together to create a **secure and inc
 PAO's **online events** are designed to be **accessible, secure, and inclusive** for all participants. We take **proactive steps** to ensure a **positive experience** for everyone involved.
 
 ### Digital Security & Code of Conduct
-- All participants are expected to follow PAO’s  **[Code of Conduct](https://github.com/PythonAsiaOrganization/public-docs/blob/main/CODE_OF_CONDUCT.md)**.
+- All participants are expected to follow PAO’s **[Code of Conduct](https://github.com/PythonAsiaOrganization/public-docs/blob/main/CODE_OF_CONDUCT.md)**.
 - **Security measures** are in place to **prevent harassment, spam, and disruptive behavior**.
 - **Organizers will monitor online discussions** and enforce **community guidelines**.
 
@@ -25,11 +23,11 @@ PAO's **online events** are designed to be **accessible, secure, and inclusive**
 - **Captions** will be provided where applicable to enhance **accessibility**.
 - A **dedicated support team** will assist attendees with **technical issues, platform access, and troubleshooting**.
 
-### **Digital Well-being**
+### Digital Well-being
 - Participants are encouraged to **take breaks** to avoid **screen fatigue**.
 - We recommend using **comfortable setups** to ensure a **positive virtual experience**.
 
-## **Health & Safety for In-Person Events**
+## Health & Safety for In-Person Events
 
 PAO supports **regional Python conferences, meetups, and workshops** by providing **resources** to local organizers. While PAO does not always set the **health guidelines** for these events, we encourage all organizers to follow **reasonable safety measures** in line with **local regulations and venue requirements**.
 
@@ -37,7 +35,7 @@ PAO supports **regional Python conferences, meetups, and workshops** by providin
 - **Organizers should provide sanitization stations** and maintain **good hygiene practices**.
 - **Adequate ventilation and accessible facilities** should be ensured whenever possible.
 
-### **Respect for Personal Boundaries**
+### Respect for Personal Boundaries
 - Attendees should **respect personal space** and the **comfort levels of others**.
 - **Masking and social distancing preferences** should be accommodated whenever possible.
 
