@@ -20,6 +20,7 @@ This repository holds the public policies and documents of the Python Asia Organ
 ### Events
 
 - [PythonAsia Conference and PAO Events](./events/pythonasia.md): the PythonAsia conference (formerly PyCon APAC), past and upcoming editions, and other PAO events
+- [PAO Event Policies (draft)](./events/event-policies.md): ticket waivers for invited speakers and affordable social events
 
 ### Sponsorship
 
