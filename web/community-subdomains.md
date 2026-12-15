@@ -64,21 +64,21 @@ Community subdomains are available to:
 
 ### Technical Requirements
 
-### Setup
+#### Setup
 
 - Communities must provide PAO with a **domain name** (not just a URL) that they control as the CNAME target.
 - PAO will configure a CNAME record pointing the subdomain to the community’s provided domain.
 - Using a domain you control gives you full control over the subdomain, including email configuration.
 - Communities can make changes to their target domain without requiring PAO DNS updates.
 
-### Hosting Requirements
+#### Hosting Requirements
 
 - **Use a domain you control**: The CNAME target must be a domain name that your organization owns or has long-term control over.
 - **Avoid problematic services**: Services like GitHub Pages or Vercel that don’t work well with CNAMEs should be avoided.
 - **No wildcard subdomains**: We do not support wildcard CNAME configurations (e.g., `*.community.pythonasia.org`) due to security concerns.
 - Communities must ensure their target domain remains active and accessible.
 
-**Technical Notes**
+#### Technical Notes
 
 - CNAME configuration allows communities to manage their own subdomains independently.
 - Communities can configure email services on their subdomain once the CNAME is established.
@@ -103,11 +103,11 @@ Community subdomains are available to:
 Violations of Acceptable Use may result in suspension or permanent removal of the subdomain.
 
 ### Content Responsibility
-*   **You're in Charge of Your Content:** Communities are fully responsible for everything on their subdomains.
-*   **Follow Our Code of Conduct:** All content must follow PAO’s [Code of Conduct](https://github.com/PythonAsiaOrganization/public-docs/blob/main/CODE_OF_CONDUCT.md).
-*   **Be Transparent About Your Relationship:** Communities must include clear disclaimers on their websites explaining their relationship with PAO.
-*   **PAO Can Request Changes:** PAO reserves the right to ask for changes or removal of content.
-*   **Inactive Sites May Be Removed:** If a community's website hasn't been updated in a while, or we can't reach the main contacts, we may remove the CNAME registration without notice.
+* **You're in Charge of Your Content:** Communities are fully responsible for everything on their subdomains.
+* **Follow Our Code of Conduct:** All content must follow PAO’s [Code of Conduct](https://github.com/PythonAsiaOrganization/public-docs/blob/main/CODE_OF_CONDUCT.md).
+* **Be Transparent About Your Relationship:** Communities must include clear disclaimers on their websites explaining their relationship with PAO.
+* **PAO Can Request Changes:** PAO reserves the right to ask for changes or removal of content.
+* **Inactive Sites May Be Removed:** If a community's website hasn't been updated in a while, or we can't reach the main contacts, we may remove the CNAME registration without notice.
 
 ### Code of Conduct Requirement
 
